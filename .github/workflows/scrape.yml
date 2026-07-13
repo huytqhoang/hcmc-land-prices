@@ -21,7 +21,7 @@ jobs:
           cache: "pip"
 
       - name: Install dependencies
-        run: pip install requests supabase
+        run: pip install -r requirements.txt
 
       - name: Scrape listings
         run: python scraper.py
