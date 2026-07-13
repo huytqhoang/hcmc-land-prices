@@ -1,0 +1,632 @@
+2026-07-13 10:24:33,053 INFO Discovering ward codes...
+2026-07-13 10:25:05,068 INFO Discovered 257 unique wards across HCMC
+2026-07-13 10:25:05,068 INFO 
+============================================================
+2026-07-13 10:25:05,069 INFO Category: 1040 (dat_nen) — 257 wards to query
+2026-07-13 10:25:05,263 INFO   [1/257] Phường Bến Nghé                     Quận 1                    → 5 ads
+2026-07-13 10:25:06,241 INFO   [2/257] Phường Tân Định                     Quận 1                    → 2 ads
+2026-07-13 10:25:08,164 INFO   [4/257] Phường Cầu Ông Lãnh                 Quận 1                    → 2 ads
+2026-07-13 10:25:15,681 INFO   [12/257] Phường 1                            Quận 3                    → 1 ads
+2026-07-13 10:25:17,596 INFO   [14/257] Phường 10                           Quận 3                    → 1 ads
+2026-07-13 10:25:18,571 INFO   [15/257] Phường Võ Thị Sáu                   Quận 3                    → 1 ads
+2026-07-13 10:25:19,544 INFO   [16/257] Phường 3                            Quận 3                    → 1 ads
+2026-07-13 10:25:29,518 INFO   [26/257] Phường 2                            Quận 4                    → 1 ads
+2026-07-13 10:25:41,555 INFO   [39/257] Phường 2                            Quận 5                    → 1 ads
+2026-07-13 10:25:46,276 INFO   [44/257]                                     Quận 5                    → 1 ads
+2026-07-13 10:25:49,462 INFO   [47/257] Phường 8                            Quận 5                    → 1 ads
+2026-07-13 10:25:50,422 INFO   [48/257] Phường 10                           Quận 5                    → 1 ads
+2026-07-13 10:25:52,459 INFO   [50/257] Phường 11                           Quận 6                    → 6 ads
+2026-07-13 10:25:53,439 INFO   [51/257] Phường 13                           Quận 6                    → 5 ads
+2026-07-13 10:25:55,559 INFO   [53/257] Phường 10                           Quận 6                    → 11 ads
+2026-07-13 10:25:58,482 INFO   [56/257] Phường 14                           Quận 6                    → 1 ads
+2026-07-13 10:26:05,348 INFO   [63/257] Phường Tân Hưng                     Quận 7                    → 10 ads
+2026-07-13 10:26:06,681 INFO   [64/257] Phường Tân Thuận Đông               Quận 7                    → 7 ads
+2026-07-13 10:26:07,916 INFO   [65/257] Phường Bình Thuận                   Quận 7                    → 13 ads
+2026-07-13 10:26:09,332 INFO   [66/257] Phường Phú Thuận                    Quận 7                    → 50 ads
+2026-07-13 10:26:10,417 INFO   [67/257] Phường Tân Phú                      Quận 7                    → 11 ads
+2026-07-13 10:26:11,480 INFO   [68/257] Phường Tân Quy                      Quận 7                    → 12 ads
+2026-07-13 10:26:12,648 INFO   [69/257] Phường Phú Mỹ                       Quận 7                    → 27 ads
+2026-07-13 10:26:13,863 INFO   [70/257] Phường Tân Phong                    Quận 7                    → 19 ads
+2026-07-13 10:26:14,907 INFO   [71/257] Phường Tân Thuận Tây                Quận 7                    → 10 ads
+2026-07-13 10:26:17,710 INFO   [74/257] Phường 11                           Quận 8                    → 1 ads
+2026-07-13 10:26:19,898 INFO   [76/257] Phường 7                            Quận 8                    → 42 ads
+2026-07-13 10:26:20,920 INFO   [77/257] Phường 4                            Quận 8                    → 7 ads
+2026-07-13 10:26:21,882 INFO   [78/257] Phường 9                            Quận 8                    → 1 ads
+2026-07-13 10:26:22,886 INFO   [79/257] Phường 5                            Quận 8                    → 2 ads
+2026-07-13 10:26:23,992 INFO   [80/257] Phường 16                           Quận 8                    → 8 ads
+2026-07-13 10:26:24,969 INFO   [81/257] Phường 3                            Quận 8                    → 2 ads
+2026-07-13 10:26:30,510 INFO   [87/257] Phường 6                            Quận 10                   → 1 ads
+2026-07-13 10:26:34,425 INFO   [91/257] Phường 10                           Quận 10                   → 3 ads
+2026-07-13 10:26:35,381 INFO   [92/257] Phường 1                            Quận 10                   → 2 ads
+2026-07-13 10:26:39,140 INFO   [96/257] Phường 10                           Quận 11                   → 1 ads
+2026-07-13 10:26:40,116 INFO   [97/257] Phường 3                            Quận 11                   → 1 ads
+2026-07-13 10:26:43,762 INFO   [100/257] Phường 15                           Quận 11                   → 1 ads
+2026-07-13 10:26:44,729 INFO   [101/257] Phường 5                            Quận 11                   → 2 ads
+2026-07-13 10:26:45,714 INFO   [102/257] Phường 13                           Quận 11                   → 1 ads
+2026-07-13 10:26:46,684 INFO   [103/257] Phường 2                            Quận 11                   → 1 ads
+2026-07-13 10:26:53,614 INFO   ward Phường Thạnh Xuân (Quận 12): 147 listings — price slicing
+2026-07-13 10:27:02,356 INFO   [110/257] Phường Thạnh Xuân                   Quận 12                   → 50 ads
+2026-07-13 10:27:03,951 INFO   [111/257] Phường Hiệp Thành                   Quận 12                   → 45 ads
+2026-07-13 10:27:05,442 INFO   ward Phường Đông Hưng Thuận (Quận 12): 52 listings — price slicing
+2026-07-13 10:27:14,332 INFO   [112/257] Phường Đông Hưng Thuận              Quận 12                   → 50 ads
+2026-07-13 10:27:15,462 INFO   [113/257] Phường Trung Mỹ Tây                 Quận 12                   → 18 ads
+2026-07-13 10:27:16,985 INFO   ward Phường Thới An (Quận 12): 85 listings — price slicing
+2026-07-13 10:27:26,004 INFO   [114/257] Phường Thới An                      Quận 12                   → 50 ads
+2026-07-13 10:27:27,423 INFO   ward Phường An Phú Đông (Quận 12): 142 listings — price slicing
+2026-07-13 10:27:36,269 INFO   [115/257] Phường An Phú Đông                  Quận 12                   → 50 ads
+2026-07-13 10:27:37,527 INFO   [116/257] Phường Tân Thới Nhất                Quận 12                   → 40 ads
+2026-07-13 10:27:38,748 INFO   [117/257] Phường Tân Chánh Hiệp               Quận 12                   → 28 ads
+2026-07-13 10:27:40,451 INFO   ward Phường Thạnh Lộc (Quận 12): 86 listings — price slicing
+2026-07-13 10:27:50,146 INFO   [118/257] Phường Thạnh Lộc                    Quận 12                   → 50 ads
+2026-07-13 10:27:51,443 INFO   [119/257] Phường Tân Thới Hiệp                Quận 12                   → 23 ads
+2026-07-13 10:27:52,467 INFO   [120/257] Phường Tân Hưng Thuận               Quận 12                   → 5 ads
+2026-07-13 10:27:53,557 INFO   [121/257] Phường Bình Trị Đông B              Quận Bình Tân             → 27 ads
+2026-07-13 10:27:54,814 INFO   [122/257] Phường Bình Trị Đông A              Quận Bình Tân             → 21 ads
+2026-07-13 10:27:56,175 INFO   [123/257] Phường Bình Hưng Hòa                Quận Bình Tân             → 41 ads
+2026-07-13 10:27:57,477 INFO   [124/257] Phường Tân Tạo A                    Quận Bình Tân             → 16 ads
+2026-07-13 10:27:59,105 INFO   [125/257] Phường An Lạc A                     Quận Bình Tân             → 5 ads
+2026-07-13 10:28:00,525 INFO   [126/257] Phường Tân Tạo                      Quận Bình Tân             → 38 ads
+2026-07-13 10:28:01,938 INFO   [127/257] Phường An Lạc                       Quận Bình Tân             → 37 ads
+2026-07-13 10:28:03,227 INFO   [128/257] Phường Bình Hưng Hoà B              Quận Bình Tân             → 40 ads
+2026-07-13 10:28:04,457 INFO   [129/257] Phường Bình Hưng Hoà A              Quận Bình Tân             → 24 ads
+2026-07-13 10:28:05,778 INFO   [130/257] Phường Bình Trị Đông                Quận Bình Tân             → 49 ads
+2026-07-13 10:28:06,732 INFO   [131/257] Phường 1                            Quận Bình Thạnh           → 1 ads
+2026-07-13 10:28:07,717 INFO   [132/257] Phường 25                           Quận Bình Thạnh           → 1 ads
+2026-07-13 10:28:08,997 INFO   [133/257] Phường 6                            Quận Bình Thạnh           → 1 ads
+2026-07-13 10:28:10,385 INFO   [134/257] Phường 22                           Quận Bình Thạnh           → 6 ads
+2026-07-13 10:28:11,573 INFO   [135/257] Phường 11                           Quận Bình Thạnh           → 9 ads
+2026-07-13 10:28:12,568 INFO   [136/257] Phường 26                           Quận Bình Thạnh           → 2 ads
+2026-07-13 10:28:13,658 INFO   [137/257] Phường 2                            Quận Bình Thạnh           → 3 ads
+2026-07-13 10:28:15,615 INFO   [139/257] Phường 3                            Quận Bình Thạnh           → 2 ads
+2026-07-13 10:28:16,614 INFO   [140/257] Phường 12                           Quận Bình Thạnh           → 5 ads
+2026-07-13 10:28:17,876 INFO   ward Phường 13 (Quận Bình Thạnh): 70 listings — price slicing
+2026-07-13 10:28:26,933 INFO   [141/257] Phường 13                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:28:27,962 INFO   [142/257] Phường 17                           Quận Bình Thạnh           → 5 ads
+2026-07-13 10:28:29,001 INFO   [143/257] Phường 5                            Quận Bình Thạnh           → 3 ads
+2026-07-13 10:28:31,873 INFO   [146/257] Phường 24                           Quận Bình Thạnh           → 1 ads
+2026-07-13 10:28:32,836 INFO   [147/257] Phường 7                            Quận Bình Thạnh           → 2 ads
+2026-07-13 10:28:33,812 INFO   [148/257] Phường 15                           Quận Bình Thạnh           → 1 ads
+2026-07-13 10:28:34,773 INFO   [149/257] Phường 14                           Quận Bình Thạnh           → 1 ads
+2026-07-13 10:28:35,825 INFO   [150/257] Phường 10                           Quận Gò Vấp               → 8 ads
+2026-07-13 10:28:36,957 INFO   [151/257] Phường 14                           Quận Gò Vấp               → 14 ads
+2026-07-13 10:28:38,126 INFO   [152/257] Phường 1                            Quận Gò Vấp               → 7 ads
+2026-07-13 10:28:39,211 INFO   [153/257] Phường 12                           Quận Gò Vấp               → 20 ads
+2026-07-13 10:28:40,187 INFO   [154/257] Phường 5                            Quận Gò Vấp               → 2 ads
+2026-07-13 10:28:41,316 INFO   [155/257] Phường 9                            Quận Gò Vấp               → 7 ads
+2026-07-13 10:28:42,297 INFO   [156/257] Phường 3                            Quận Gò Vấp               → 2 ads
+2026-07-13 10:28:43,307 INFO   [157/257] Phường 6                            Quận Gò Vấp               → 8 ads
+2026-07-13 10:28:44,334 INFO   [158/257] Phường 7                            Quận Gò Vấp               → 2 ads
+2026-07-13 10:28:45,403 INFO   [159/257] Phường 15                           Quận Gò Vấp               → 9 ads
+2026-07-13 10:28:46,454 INFO   [160/257] Phường 16                           Quận Gò Vấp               → 10 ads
+2026-07-13 10:28:47,542 INFO   [161/257] Phường 11                           Quận Gò Vấp               → 8 ads
+2026-07-13 10:28:48,593 INFO   [162/257] Phường 4                            Quận Gò Vấp               → 1 ads
+2026-07-13 10:28:49,590 INFO   [163/257] Phường 8                            Quận Gò Vấp               → 1 ads
+2026-07-13 10:28:50,579 INFO   [164/257] Phường 13                           Quận Phú Nhuận            → 2 ads
+2026-07-13 10:28:51,642 INFO   [165/257] Phường 7                            Quận Phú Nhuận            → 3 ads
+2026-07-13 10:28:55,402 INFO   [169/257] Phường 1                            Quận Phú Nhuận            → 1 ads
+2026-07-13 10:29:00,012 INFO   [174/257] Phường 15                           Quận Phú Nhuận            → 1 ads
+2026-07-13 10:29:01,045 INFO   [175/257] Phường 10                           Quận Tân Bình             → 4 ads
+2026-07-13 10:29:02,095 INFO   [176/257] Phường 8                            Quận Tân Bình             → 2 ads
+2026-07-13 10:29:03,059 INFO   [177/257] Phường 2                            Quận Tân Bình             → 3 ads
+2026-07-13 10:29:06,908 INFO   [181/257] Phường 1                            Quận Tân Bình             → 7 ads
+2026-07-13 10:29:08,235 INFO   [182/257] Phường 15                           Quận Tân Bình             → 15 ads
+2026-07-13 10:29:09,265 INFO   [183/257] Phường 13                           Quận Tân Bình             → 6 ads
+2026-07-13 10:29:10,378 INFO   [184/257] Phường 9                            Quận Tân Bình             → 7 ads
+2026-07-13 10:29:11,346 INFO   [185/257] Phường 14                           Quận Tân Bình             → 1 ads
+2026-07-13 10:29:12,421 INFO   [186/257] Phường Phú Thạnh                    Quận Tân Phú              → 8 ads
+2026-07-13 10:29:13,457 INFO   [187/257] Phường Sơn Kỳ                       Quận Tân Phú              → 2 ads
+2026-07-13 10:29:14,437 INFO   [188/257] Phường Phú Trung                    Quận Tân Phú              → 5 ads
+2026-07-13 10:29:15,506 INFO   [189/257] Phường Hiệp Tân                     Quận Tân Phú              → 6 ads
+2026-07-13 10:29:16,529 INFO   [190/257] Phường Tân Quý                      Quận Tân Phú              → 6 ads
+2026-07-13 10:29:17,563 INFO   [191/257] Phường Hòa Thạnh                    Quận Tân Phú              → 6 ads
+2026-07-13 10:29:18,614 INFO   [192/257] Phường Tây Thạnh                    Quận Tân Phú              → 14 ads
+2026-07-13 10:29:19,672 INFO   [193/257] Phường Phú Thọ Hòa                  Quận Tân Phú              → 8 ads
+2026-07-13 10:29:20,641 INFO   [194/257] Phường Tân Sơn Nhì                  Quận Tân Phú              → 1 ads
+2026-07-13 10:29:23,568 INFO   [197/257] Xã Phạm Văn Hai                     Huyện Bình Chánh          → 30 ads
+2026-07-13 10:29:24,657 INFO   [198/257] Thị trấn Tân Túc                    Huyện Bình Chánh          → 22 ads
+2026-07-13 10:29:25,922 INFO   [199/257] Xã Vĩnh Lộc B                       Huyện Bình Chánh          → 31 ads
+2026-07-13 10:29:27,288 INFO   [200/257] Xã Phong Phú                        Huyện Bình Chánh          → 42 ads
+2026-07-13 10:29:28,622 INFO   [201/257] Xã Bình Chánh                       Huyện Bình Chánh          → 43 ads
+2026-07-13 10:29:29,865 INFO   [202/257] Xã Bình Hưng                        Huyện Bình Chánh          → 40 ads
+2026-07-13 10:29:30,959 INFO   [203/257] Xã Đa Phước                         Huyện Bình Chánh          → 15 ads
+2026-07-13 10:29:32,224 INFO   [204/257] Xã Vĩnh Lộc A                       Huyện Bình Chánh          → 41 ads
+2026-07-13 10:29:33,324 INFO   [205/257] Xã Quy Đức                          Huyện Bình Chánh          → 14 ads
+2026-07-13 10:29:34,448 INFO   [206/257] Xã An Phú Tây                       Huyện Bình Chánh          → 13 ads
+2026-07-13 10:29:35,504 INFO   [207/257] Xã Tân Kiên                         Huyện Bình Chánh          → 16 ads
+2026-07-13 10:29:36,718 INFO   [208/257] Xã Tân Quý Tây                      Huyện Bình Chánh          → 24 ads
+2026-07-13 10:29:38,040 INFO   ward Xã Tân Thông Hội (Huyện Củ Chi): 108 listings — price slicing
+2026-07-13 10:29:46,795 INFO   [209/257] Xã Tân Thông Hội                    Huyện Củ Chi              → 50 ads
+2026-07-13 10:29:48,140 INFO   ward Xã Tân Phú Trung (Huyện Củ Chi): 89 listings — price slicing
+2026-07-13 10:30:00,154 INFO   [210/257] Xã Tân Phú Trung                    Huyện Củ Chi              → 50 ads
+2026-07-13 10:30:01,378 INFO   [211/257] Xã Phú Hòa Đông                     Huyện Củ Chi              → 24 ads
+2026-07-13 10:30:02,601 INFO   [212/257] Xã Phước Vĩnh An                    Huyện Củ Chi              → 32 ads
+2026-07-13 10:30:03,868 INFO   [213/257] Xã Nhuận Đức                        Huyện Củ Chi              → 32 ads
+2026-07-13 10:30:05,252 INFO   ward Xã Tân An Hội (Huyện Củ Chi): 84 listings — price slicing
+2026-07-13 10:30:15,198 INFO   [214/257] Xã Tân An Hội                       Huyện Củ Chi              → 50 ads
+2026-07-13 10:30:16,340 INFO   [215/257] Xã Phú Mỹ Hưng                      Huyện Củ Chi              → 9 ads
+2026-07-13 10:30:17,885 INFO   ward Xã Bình Mỹ (Huyện Củ Chi): 62 listings — price slicing
+2026-07-13 10:30:27,217 INFO   [216/257] Xã Bình Mỹ                          Huyện Củ Chi              → 50 ads
+2026-07-13 10:30:28,484 INFO   ward Thị trấn Củ Chi (Huyện Củ Chi): 90 listings — price slicing
+2026-07-13 10:30:37,830 INFO   [217/257] Thị trấn Củ Chi                     Huyện Củ Chi              → 50 ads
+2026-07-13 10:30:39,198 INFO   ward Xã Thái Mỹ (Huyện Củ Chi): 65 listings — price slicing
+2026-07-13 10:30:48,342 INFO   [218/257] Xã Thái Mỹ                          Huyện Củ Chi              → 50 ads
+2026-07-13 10:30:49,639 INFO   [219/257] Xã An Nhơn Tây                      Huyện Củ Chi              → 36 ads
+2026-07-13 10:30:50,746 INFO   [220/257] Xã Trung An                         Huyện Củ Chi              → 18 ads
+2026-07-13 10:30:52,086 INFO   [221/257] Xã Phước Thạnh                      Huyện Củ Chi              → 16 ads
+2026-07-13 10:30:53,186 INFO   [222/257] Xã Phạm Văn Cội                     Huyện Củ Chi              → 11 ads
+2026-07-13 10:30:54,445 INFO   [223/257] Xã Tân Thạnh Đông                   Huyện Củ Chi              → 42 ads
+2026-07-13 10:30:55,499 INFO   [224/257] Xã Trung Lập Hạ                     Huyện Củ Chi              → 14 ads
+2026-07-13 10:30:56,995 INFO   ward Xã Đông Thạnh (Huyện Hóc Môn): 115 listings — price slicing
+2026-07-13 10:31:06,049 INFO   [225/257] Xã Đông Thạnh                       Huyện Hóc Môn             → 50 ads
+2026-07-13 10:31:07,466 INFO   ward Xã Bà Điểm (Huyện Hóc Môn): 123 listings — price slicing
+2026-07-13 10:31:16,567 INFO   [226/257] Xã Bà Điểm                          Huyện Hóc Môn             → 50 ads
+2026-07-13 10:31:17,911 INFO   [227/257] Xã Nhị Bình                         Huyện Hóc Môn             → 41 ads
+2026-07-13 10:31:19,324 INFO   [228/257] Xã Tân Hiệp                         Huyện Hóc Môn             → 44 ads
+2026-07-13 10:31:21,111 INFO   [229/257] Xã Xuân Thới Sơn                    Huyện Hóc Môn             → 48 ads
+2026-07-13 10:31:22,495 INFO   [230/257] Xã Xuân Thới Thượng                 Huyện Hóc Môn             → 45 ads
+2026-07-13 10:31:23,770 INFO   [231/257] Xã Xuân Thới Đông                   Huyện Hóc Môn             → 28 ads
+2026-07-13 10:31:25,207 INFO   ward Xã Thới Tam Thôn (Huyện Hóc Môn): 71 listings — price slicing
+2026-07-13 10:31:34,315 INFO   [232/257] Xã Thới Tam Thôn                    Huyện Hóc Môn             → 50 ads
+2026-07-13 10:31:35,550 INFO   [233/257] Xã Tân Xuân                         Huyện Hóc Môn             → 30 ads
+2026-07-13 10:31:36,696 INFO   [234/257] Xã Trung Chánh                      Huyện Hóc Môn             → 11 ads
+2026-07-13 10:31:37,842 INFO   [235/257] Xã Tân Thới Nhì                     Huyện Hóc Môn             → 15 ads
+2026-07-13 10:31:38,972 INFO   [236/257] Thị trấn Hóc Môn                    Huyện Hóc Môn             → 23 ads
+2026-07-13 10:31:40,088 INFO   [237/257] Phường An Phú (Quận 2 cũ)           Thành phố Thủ Đức         → 10 ads
+2026-07-13 10:31:41,410 INFO   ward Phường Hiệp Bình Phước (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 85 listings — price slicing
+2026-07-13 10:31:50,769 INFO   [238/257] Phường Hiệp Bình Phước (Quận Thủ Đức cũ) Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:31:52,153 INFO   ward Phường Hiệp Bình Chánh (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 84 listings — price slicing
+2026-07-13 10:32:01,751 INFO   [239/257] Phường Hiệp Bình Chánh (Quận Thủ Đức cũ) Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:32:03,133 INFO   [240/257] Phường Tam Bình (Quận Thủ Đức cũ)   Thành phố Thủ Đức         → 37 ads
+2026-07-13 10:32:04,481 INFO   ward Phường Phú Hữu (Quận 9 cũ) (Thành phố Thủ Đức): 71 listings — price slicing
+2026-07-13 10:32:13,847 INFO   [241/257] Phường Phú Hữu (Quận 9 cũ)          Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:32:15,209 INFO   [242/257] Phường Tăng Nhơn Phú A (Quận 9 cũ)  Thành phố Thủ Đức         → 40 ads
+2026-07-13 10:32:16,563 INFO   ward Phường Trường Thọ (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 55 listings — price slicing
+2026-07-13 10:32:25,646 INFO   [243/257] Phường Trường Thọ (Quận Thủ Đức cũ) Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:32:27,053 INFO   ward Phường Linh Trung (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 53 listings — price slicing
+2026-07-13 10:32:36,184 INFO   [244/257] Phường Linh Trung (Quận Thủ Đức cũ) Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:32:37,685 INFO   [245/257] Phường Long Thạnh Mỹ (Quận 9 cũ)    Thành phố Thủ Đức         → 48 ads
+2026-07-13 10:32:38,696 INFO   [246/257] Phường Phước Long A (Quận 9 cũ)     Thành phố Thủ Đức         → 4 ads
+2026-07-13 10:32:39,998 INFO   [247/257] Phường Bình Thọ (Quận Thủ Đức cũ)   Thành phố Thủ Đức         → 10 ads
+2026-07-13 10:32:41,018 INFO   [248/257] Phường Cát Lái (Quận 2 cũ)          Thành phố Thủ Đức         → 10 ads
+2026-07-13 10:32:42,162 INFO   [249/257] Phường Tam Phú (Quận Thủ Đức cũ)    Thành phố Thủ Đức         → 20 ads
+2026-07-13 10:32:43,736 INFO   ward Phường Phước Long B (Quận 9 cũ) (Thành phố Thủ Đức): 73 listings — price slicing
+2026-07-13 10:32:52,880 INFO   [250/257] Phường Phước Long B (Quận 9 cũ)     Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:32:54,265 INFO   ward Phường Trường Thạnh (Quận 9 cũ) (Thành phố Thủ Đức): 75 listings — price slicing
+2026-07-13 10:33:03,920 INFO   [251/257] Phường Trường Thạnh (Quận 9 cũ)     Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:33:05,159 INFO   [252/257] Phường Thảo Điền (Quận 2 cũ)        Thành phố Thủ Đức         → 13 ads
+2026-07-13 10:33:06,370 INFO   [253/257] Phường Thạnh Mỹ Lợi (Quận 2 cũ)     Thành phố Thủ Đức         → 25 ads
+2026-07-13 10:33:07,879 INFO   ward Phường Long Trường (Quận 9 cũ) (Thành phố Thủ Đức): 136 listings — price slicing
+2026-07-13 10:33:17,305 INFO   [254/257] Phường Long Trường (Quận 9 cũ)      Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:33:18,533 INFO   ward Phường An Khánh (Quận 2 cũ) (Thành phố Thủ Đức): 107 listings — price slicing
+2026-07-13 10:33:27,643 INFO   [255/257] Phường An Khánh (Quận 2 cũ)         Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:33:28,858 INFO   [256/257] Phường Linh Tây (Quận Thủ Đức cũ)   Thành phố Thủ Đức         → 20 ads
+2026-07-13 10:33:30,391 INFO   ward Phường Linh Đông (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 57 listings — price slicing
+2026-07-13 10:33:39,545 INFO   [257/257] Phường Linh Đông (Quận Thủ Đức cũ)  Thành phố Thủ Đức         → 50 ads
+2026-07-13 10:33:40,345 INFO   Category dat_nen done: 3320 upserted
+2026-07-13 10:33:40,345 INFO 
+============================================================
+2026-07-13 10:33:40,345 INFO Category: 1020 (nha_rieng) — 257 wards to query
+2026-07-13 10:33:40,773 INFO   [1/257] Phường Bến Nghé                     Quận 1                    → 31 ads
+2026-07-13 10:33:42,076 INFO   ward Phường Tân Định (Quận 1): 118 listings — price slicing
+2026-07-13 10:33:51,320 INFO   [2/257] Phường Tân Định                     Quận 1                    → 50 ads
+2026-07-13 10:33:52,517 INFO   ward Phường Bến Thành (Quận 1): 67 listings — price slicing
+2026-07-13 10:34:01,599 INFO   [3/257] Phường Bến Thành                    Quận 1                    → 50 ads
+2026-07-13 10:34:03,005 INFO   ward Phường Cầu Ông Lãnh (Quận 1): 63 listings — price slicing
+2026-07-13 10:34:12,130 INFO   [4/257] Phường Cầu Ông Lãnh                 Quận 1                    → 50 ads
+2026-07-13 10:34:13,537 INFO   ward Phường Đa Kao (Quận 1): 51 listings — price slicing
+2026-07-13 10:34:22,700 INFO   [5/257] Phường Đa Kao                       Quận 1                    → 50 ads
+2026-07-13 10:34:24,021 INFO   [6/257] Phường Phạm Ngũ Lão                 Quận 1                    → 40 ads
+2026-07-13 10:34:25,339 INFO   ward Phường Cầu Kho (Quận 1): 53 listings — price slicing
+2026-07-13 10:34:34,730 INFO   [7/257] Phường Cầu Kho                      Quận 1                    → 50 ads
+2026-07-13 10:34:35,924 INFO   [8/257] Phường Nguyễn Thái Bình             Quận 1                    → 22 ads
+2026-07-13 10:34:37,108 INFO   [9/257] Phường Cô Giang                     Quận 1                    → 33 ads
+2026-07-13 10:34:38,474 INFO   ward Phường Nguyễn Cư Trinh (Quận 1): 55 listings — price slicing
+2026-07-13 10:34:47,442 INFO   [10/257] Phường Nguyễn Cư Trinh              Quận 1                    → 50 ads
+2026-07-13 10:34:49,066 INFO   ward Phường 5 (Quận 3): 53 listings — price slicing
+2026-07-13 10:34:58,105 INFO   [11/257] Phường 5                            Quận 3                    → 50 ads
+2026-07-13 10:34:59,516 INFO   [12/257] Phường 1                            Quận 3                    → 43 ads
+2026-07-13 10:35:00,797 INFO   [13/257] Phường 12                           Quận 3                    → 40 ads
+2026-07-13 10:35:02,149 INFO   [14/257] Phường 10                           Quận 3                    → 34 ads
+2026-07-13 10:35:03,484 INFO   ward Phường Võ Thị Sáu (Quận 3): 133 listings — price slicing
+2026-07-13 10:35:12,915 INFO   [15/257] Phường Võ Thị Sáu                   Quận 3                    → 50 ads
+2026-07-13 10:35:14,333 INFO   [16/257] Phường 3                            Quận 3                    → 47 ads
+2026-07-13 10:35:15,673 INFO   ward Phường 14 (Quận 3): 76 listings — price slicing
+2026-07-13 10:35:24,817 INFO   [17/257] Phường 14                           Quận 3                    → 50 ads
+2026-07-13 10:35:26,080 INFO   ward Phường 11 (Quận 3): 76 listings — price slicing
+2026-07-13 10:35:35,235 INFO   [18/257] Phường 11                           Quận 3                    → 50 ads
+2026-07-13 10:35:36,574 INFO   ward Phường 4 (Quận 3): 111 listings — price slicing
+2026-07-13 10:35:45,575 INFO   [19/257] Phường 4                            Quận 3                    → 50 ads
+2026-07-13 10:35:46,706 INFO   [20/257] Phường 13                           Quận 3                    → 20 ads
+2026-07-13 10:35:48,083 INFO   ward Phường 9 (Quận 3): 67 listings — price slicing
+2026-07-13 10:35:57,160 INFO   [21/257] Phường 9                            Quận 3                    → 50 ads
+2026-07-13 10:35:58,458 INFO   [22/257] Phường 2                            Quận 3                    → 48 ads
+2026-07-13 10:35:59,495 INFO   [23/257] Phường 1                            Quận 4                    → 10 ads
+2026-07-13 10:36:00,839 INFO   [24/257] Phường 13                           Quận 4                    → 31 ads
+2026-07-13 10:36:02,302 INFO   [25/257] Phường 18                           Quận 4                    → 19 ads
+2026-07-13 10:36:03,960 INFO   [26/257] Phường 2                            Quận 4                    → 26 ads
+2026-07-13 10:36:05,465 INFO   [27/257] Phường 15                           Quận 4                    → 31 ads
+2026-07-13 10:36:06,913 INFO   [28/257] Phường 16                           Quận 4                    → 40 ads
+2026-07-13 10:36:08,000 INFO   [29/257] Phường 6                            Quận 4                    → 10 ads
+2026-07-13 10:36:09,313 INFO   [30/257] Phường 14                           Quận 4                    → 32 ads
+2026-07-13 10:36:10,593 INFO   [31/257] Phường 9                            Quận 4                    → 31 ads
+2026-07-13 10:36:12,026 INFO   [32/257] Phường 8                            Quận 4                    → 41 ads
+2026-07-13 10:36:13,457 INFO   ward Phường 4 (Quận 4): 59 listings — price slicing
+2026-07-13 10:36:22,653 INFO   [33/257] Phường 4                            Quận 4                    → 50 ads
+2026-07-13 10:36:23,861 INFO   [34/257] Phường 3                            Quận 4                    → 21 ads
+2026-07-13 10:36:25,078 INFO   [35/257] Phường 10                           Quận 4                    → 26 ads
+2026-07-13 10:36:26,244 INFO   [36/257] Phường 14                           Quận 5                    → 19 ads
+2026-07-13 10:36:27,417 INFO   [37/257] Phường 12                           Quận 5                    → 22 ads
+2026-07-13 10:36:28,666 INFO   [38/257] Phường 7                            Quận 5                    → 43 ads
+2026-07-13 10:36:29,976 INFO   [39/257] Phường 2                            Quận 5                    → 49 ads
+2026-07-13 10:36:31,223 INFO   [40/257] Phường 1                            Quận 5                    → 35 ads
+2026-07-13 10:36:32,266 INFO   [41/257] Phường 13                           Quận 5                    → 8 ads
+2026-07-13 10:36:33,385 INFO   [42/257] Phường 9                            Quận 5                    → 20 ads
+2026-07-13 10:36:34,536 INFO   [43/257] Phường 3                            Quận 5                    → 16 ads
+2026-07-13 10:36:35,539 INFO   [44/257]                                     Quận 5                    → 5 ads
+2026-07-13 10:36:36,661 INFO   [45/257] Phường 4                            Quận 5                    → 24 ads
+2026-07-13 10:36:37,742 INFO   [46/257] Phường 11                           Quận 5                    → 14 ads
+2026-07-13 10:36:38,738 INFO   [47/257] Phường 8                            Quận 5                    → 5 ads
+2026-07-13 10:36:39,819 INFO   [48/257] Phường 10                           Quận 5                    → 15 ads
+2026-07-13 10:36:40,983 INFO   [49/257] Phường 5                            Quận 5                    → 25 ads
+2026-07-13 10:36:42,371 INFO   ward Phường 11 (Quận 6): 147 listings — price slicing
+2026-07-13 10:36:51,551 INFO   [50/257] Phường 11                           Quận 6                    → 50 ads
+2026-07-13 10:36:52,827 INFO   ward Phường 13 (Quận 6): 128 listings — price slicing
+2026-07-13 10:37:01,883 INFO   [51/257] Phường 13                           Quận 6                    → 50 ads
+2026-07-13 10:37:02,901 INFO   [52/257] Phường 2                            Quận 6                    → 9 ads
+2026-07-13 10:37:04,231 INFO   ward Phường 10 (Quận 6): 244 listings — price slicing
+2026-07-13 10:37:13,334 INFO   [53/257] Phường 10                           Quận 6                    → 50 ads
+2026-07-13 10:37:14,726 INFO   ward Phường 12 (Quận 6): 97 listings — price slicing
+2026-07-13 10:37:23,970 INFO   [54/257] Phường 12                           Quận 6                    → 50 ads
+2026-07-13 10:37:25,271 INFO   [55/257] Phường 6                            Quận 6                    → 34 ads
+2026-07-13 10:37:27,004 INFO   ward Phường 14 (Quận 6): 76 listings — price slicing
+2026-07-13 10:37:36,069 INFO   [56/257] Phường 14                           Quận 6                    → 50 ads
+2026-07-13 10:37:37,276 INFO   [57/257] Phường 9                            Quận 6                    → 25 ads
+2026-07-13 10:37:38,546 INFO   ward Phường 8 (Quận 6): 55 listings — price slicing
+2026-07-13 10:37:48,281 INFO   [58/257] Phường 8                            Quận 6                    → 50 ads
+2026-07-13 10:37:49,442 INFO   [59/257] Phường 1                            Quận 6                    → 22 ads
+2026-07-13 10:37:50,558 INFO   [60/257] Phường 4                            Quận 6                    → 22 ads
+2026-07-13 10:37:51,786 INFO   [61/257] Phường 3                            Quận 6                    → 21 ads
+2026-07-13 10:37:52,962 INFO   [62/257] Phường 7                            Quận 6                    → 28 ads
+2026-07-13 10:37:54,507 INFO   ward Phường Tân Hưng (Quận 7): 372 listings — price slicing
+2026-07-13 10:38:03,689 INFO   [63/257] Phường Tân Hưng                     Quận 7                    → 50 ads
+2026-07-13 10:38:05,002 INFO   ward Phường Tân Thuận Đông (Quận 7): 123 listings — price slicing
+2026-07-13 10:38:14,238 INFO   [64/257] Phường Tân Thuận Đông               Quận 7                    → 50 ads
+2026-07-13 10:38:15,568 INFO   ward Phường Bình Thuận (Quận 7): 133 listings — price slicing
+2026-07-13 10:38:25,484 INFO   [65/257] Phường Bình Thuận                   Quận 7                    → 50 ads
+2026-07-13 10:38:26,917 INFO   ward Phường Phú Thuận (Quận 7): 446 listings — price slicing
+2026-07-13 10:38:36,242 INFO   [66/257] Phường Phú Thuận                    Quận 7                    → 50 ads
+2026-07-13 10:38:37,519 INFO   ward Phường Tân Phú (Quận 7): 193 listings — price slicing
+2026-07-13 10:38:46,543 INFO   [67/257] Phường Tân Phú                      Quận 7                    → 50 ads
+2026-07-13 10:38:47,822 INFO   ward Phường Tân Quy (Quận 7): 148 listings — price slicing
+2026-07-13 10:38:56,937 INFO   [68/257] Phường Tân Quy                      Quận 7                    → 50 ads
+2026-07-13 10:38:58,334 INFO   ward Phường Phú Mỹ (Quận 7): 140 listings — price slicing
+2026-07-13 10:39:07,466 INFO   [69/257] Phường Phú Mỹ                       Quận 7                    → 50 ads
+2026-07-13 10:39:08,787 INFO   ward Phường Tân Phong (Quận 7): 101 listings — price slicing
+2026-07-13 10:39:17,863 INFO   [70/257] Phường Tân Phong                    Quận 7                    → 50 ads
+2026-07-13 10:39:19,836 INFO   ward Phường Tân Thuận Tây (Quận 7): 110 listings — price slicing
+2026-07-13 10:39:29,706 INFO   [71/257] Phường Tân Thuận Tây                Quận 7                    → 50 ads
+2026-07-13 10:39:31,112 INFO   ward Phường 2 (Quận 8): 111 listings — price slicing
+2026-07-13 10:39:40,239 INFO   [72/257] Phường 2                            Quận 8                    → 50 ads
+2026-07-13 10:39:41,648 INFO   ward Phường 6 (Quận 8): 69 listings — price slicing
+2026-07-13 10:39:50,840 INFO   [73/257] Phường 6                            Quận 8                    → 50 ads
+2026-07-13 10:39:51,909 INFO   [74/257] Phường 11                           Quận 8                    → 5 ads
+2026-07-13 10:39:53,294 INFO   ward Phường 8 (Quận 8): 57 listings — price slicing
+2026-07-13 10:40:02,496 INFO   [75/257] Phường 8                            Quận 8                    → 50 ads
+2026-07-13 10:40:03,848 INFO   ward Phường 7 (Quận 8): 97 listings — price slicing
+2026-07-13 10:40:13,353 INFO   [76/257] Phường 7                            Quận 8                    → 50 ads
+2026-07-13 10:40:14,664 INFO   ward Phường 4 (Quận 8): 231 listings — price slicing
+2026-07-13 10:40:23,833 INFO   [77/257] Phường 4                            Quận 8                    → 50 ads
+2026-07-13 10:40:25,314 INFO   ward Phường 9 (Quận 8): 65 listings — price slicing
+2026-07-13 10:40:34,538 INFO   [78/257] Phường 9                            Quận 8                    → 50 ads
+2026-07-13 10:40:35,921 INFO   ward Phường 5 (Quận 8): 151 listings — price slicing
+2026-07-13 10:40:45,192 INFO   [79/257] Phường 5                            Quận 8                    → 50 ads
+2026-07-13 10:40:46,643 INFO   ward Phường 16 (Quận 8): 127 listings — price slicing
+2026-07-13 10:40:56,710 INFO   [80/257] Phường 16                           Quận 8                    → 50 ads
+2026-07-13 10:40:58,108 INFO   ward Phường 3 (Quận 8): 153 listings — price slicing
+2026-07-13 10:41:08,082 INFO   [81/257] Phường 3                            Quận 8                    → 50 ads
+2026-07-13 10:41:09,554 INFO   [82/257] Phường 14                           Quận 8                    → 32 ads
+2026-07-13 10:41:10,963 INFO   ward Phường 1 (Quận 8): 81 listings — price slicing
+2026-07-13 10:41:20,319 INFO   [83/257] Phường 1                            Quận 8                    → 50 ads
+2026-07-13 10:41:21,647 INFO   ward Phường 12 (Quận 10): 178 listings — price slicing
+2026-07-13 10:41:30,945 INFO   [84/257] Phường 12                           Quận 10                   → 50 ads
+2026-07-13 10:41:32,559 INFO   ward Phường 14 (Quận 10): 143 listings — price slicing
+2026-07-13 10:41:42,217 INFO   [85/257] Phường 14                           Quận 10                   → 50 ads
+2026-07-13 10:41:43,640 INFO   ward Phường 15 (Quận 10): 122 listings — price slicing
+2026-07-13 10:41:53,136 INFO   [86/257] Phường 15                           Quận 10                   → 50 ads
+2026-07-13 10:41:54,523 INFO   [87/257] Phường 6                            Quận 10                   → 40 ads
+2026-07-13 10:41:55,900 INFO   [88/257] Phường 2                            Quận 10                   → 35 ads
+2026-07-13 10:41:57,405 INFO   ward Phường 13 (Quận 10): 94 listings — price slicing
+2026-07-13 10:42:06,550 INFO   [89/257] Phường 13                           Quận 10                   → 50 ads
+2026-07-13 10:42:08,354 INFO   [90/257] Phường 11                           Quận 10                   → 48 ads
+2026-07-13 10:42:11,162 INFO   ward Phường 10 (Quận 10): 81 listings — price slicing
+2026-07-13 10:42:21,254 INFO   [91/257] Phường 10                           Quận 10                   → 50 ads
+2026-07-13 10:42:22,801 INFO   [92/257] Phường 1                            Quận 10                   → 48 ads
+2026-07-13 10:42:24,548 INFO   [93/257] Phường 5                            Quận 10                   → 34 ads
+2026-07-13 10:42:25,956 INFO   ward Phường 9 (Quận 10): 67 listings — price slicing
+2026-07-13 10:42:35,299 INFO   [94/257] Phường 9                            Quận 10                   → 50 ads
+2026-07-13 10:42:36,617 INFO   [95/257] Phường 4                            Quận 10                   → 30 ads
+2026-07-13 10:42:37,889 INFO   [96/257] Phường 10                           Quận 11                   → 30 ads
+2026-07-13 10:42:39,256 INFO   ward Phường 3 (Quận 11): 72 listings — price slicing
+2026-07-13 10:42:48,270 INFO   [97/257] Phường 3                            Quận 11                   → 50 ads
+2026-07-13 10:42:49,730 INFO   ward Phường 11 (Quận 11): 58 listings — price slicing
+2026-07-13 10:42:58,770 INFO   [98/257] Phường 11                           Quận 11                   → 50 ads
+2026-07-13 10:43:00,105 INFO   ward Phường 8 (Quận 11): 52 listings — price slicing
+2026-07-13 10:43:08,853 INFO   [99/257] Phường 8                            Quận 11                   → 50 ads
+2026-07-13 10:43:10,058 INFO   [100/257] Phường 15                           Quận 11                   → 33 ads
+2026-07-13 10:43:11,348 INFO   ward Phường 5 (Quận 11): 123 listings — price slicing
+2026-07-13 10:43:20,295 INFO   [101/257] Phường 5                            Quận 11                   → 50 ads
+2026-07-13 10:43:21,551 INFO   [102/257] Phường 13                           Quận 11                   → 27 ads
+2026-07-13 10:43:22,785 INFO   [103/257] Phường 2                            Quận 11                   → 25 ads
+2026-07-13 10:43:23,996 INFO   [104/257] Phường 12                           Quận 11                   → 12 ads
+2026-07-13 10:43:25,299 INFO   [105/257] Phường 1                            Quận 11                   → 33 ads
+2026-07-13 10:43:26,569 INFO   [106/257] Phường 7                            Quận 11                   → 22 ads
+2026-07-13 10:43:27,640 INFO   [107/257] Phường 6                            Quận 11                   → 13 ads
+2026-07-13 10:43:28,984 INFO   ward Phường 14 (Quận 11): 65 listings — price slicing
+2026-07-13 10:43:37,797 INFO   [108/257] Phường 14                           Quận 11                   → 50 ads
+2026-07-13 10:43:39,094 INFO   [109/257] Phường 16                           Quận 11                   → 41 ads
+2026-07-13 10:43:40,459 INFO   ward Phường Thạnh Xuân (Quận 12): 410 listings — price slicing
+2026-07-13 10:43:49,401 INFO   [110/257] Phường Thạnh Xuân                   Quận 12                   → 50 ads
+2026-07-13 10:43:50,747 INFO   ward Phường Hiệp Thành (Quận 12): 490 listings — price slicing
+2026-07-13 10:43:59,664 INFO   [111/257] Phường Hiệp Thành                   Quận 12                   → 50 ads
+2026-07-13 10:44:00,929 INFO   ward Phường Đông Hưng Thuận (Quận 12): 375 listings — price slicing
+2026-07-13 10:44:09,881 INFO   [112/257] Phường Đông Hưng Thuận              Quận 12                   → 50 ads
+2026-07-13 10:44:11,250 INFO   ward Phường Trung Mỹ Tây (Quận 12): 226 listings — price slicing
+2026-07-13 10:44:20,003 INFO   [113/257] Phường Trung Mỹ Tây                 Quận 12                   → 50 ads
+2026-07-13 10:44:21,385 INFO   ward Phường Thới An (Quận 12): 416 listings — price slicing
+2026-07-13 10:44:30,300 INFO   [114/257] Phường Thới An                      Quận 12                   → 50 ads
+2026-07-13 10:44:31,739 INFO   ward Phường An Phú Đông (Quận 12): 211 listings — price slicing
+2026-07-13 10:44:40,892 INFO   [115/257] Phường An Phú Đông                  Quận 12                   → 50 ads
+2026-07-13 10:44:42,251 INFO   ward Phường Tân Thới Nhất (Quận 12): 213 listings — price slicing
+2026-07-13 10:44:51,263 INFO   [116/257] Phường Tân Thới Nhất                Quận 12                   → 50 ads
+2026-07-13 10:44:52,659 INFO   ward Phường Tân Chánh Hiệp (Quận 12): 354 listings — price slicing
+2026-07-13 10:45:01,600 INFO   [117/257] Phường Tân Chánh Hiệp               Quận 12                   → 50 ads
+2026-07-13 10:45:03,276 INFO   ward Phường Thạnh Lộc (Quận 12): 252 listings — price slicing
+2026-07-13 10:45:12,287 INFO   [118/257] Phường Thạnh Lộc                    Quận 12                   → 50 ads
+2026-07-13 10:45:13,703 INFO   ward Phường Tân Thới Hiệp (Quận 12): 480 listings — price slicing
+2026-07-13 10:45:22,505 INFO   [119/257] Phường Tân Thới Hiệp                Quận 12                   → 50 ads
+2026-07-13 10:45:23,912 INFO   ward Phường Tân Hưng Thuận (Quận 12): 59 listings — price slicing
+2026-07-13 10:45:32,770 INFO   [120/257] Phường Tân Hưng Thuận               Quận 12                   → 50 ads
+2026-07-13 10:45:34,096 INFO   ward Phường Bình Trị Đông B (Quận Bình Tân): 280 listings — price slicing
+2026-07-13 10:45:42,881 INFO   [121/257] Phường Bình Trị Đông B              Quận Bình Tân             → 50 ads
+2026-07-13 10:45:44,282 INFO   ward Phường Bình Trị Đông A (Quận Bình Tân): 283 listings — price slicing
+2026-07-13 10:45:53,115 INFO   [122/257] Phường Bình Trị Đông A              Quận Bình Tân             → 50 ads
+2026-07-13 10:45:54,477 INFO   ward Phường Bình Hưng Hòa (Quận Bình Tân): 553 listings — price slicing
+2026-07-13 10:46:03,211 INFO   [123/257] Phường Bình Hưng Hòa                Quận Bình Tân             → 50 ads
+2026-07-13 10:46:04,597 INFO   [124/257] Phường Tân Tạo A                    Quận Bình Tân             → 46 ads
+2026-07-13 10:46:06,063 INFO   ward Phường An Lạc A (Quận Bình Tân): 75 listings — price slicing
+2026-07-13 10:46:14,858 INFO   [125/257] Phường An Lạc A                     Quận Bình Tân             → 50 ads
+2026-07-13 10:46:16,259 INFO   ward Phường Tân Tạo (Quận Bình Tân): 290 listings — price slicing
+2026-07-13 10:46:25,223 INFO   [126/257] Phường Tân Tạo                      Quận Bình Tân             → 50 ads
+2026-07-13 10:46:26,694 INFO   ward Phường An Lạc (Quận Bình Tân): 409 listings — price slicing
+2026-07-13 10:46:35,472 INFO   [127/257] Phường An Lạc                       Quận Bình Tân             → 50 ads
+2026-07-13 10:46:36,850 INFO   ward Phường Bình Hưng Hoà B (Quận Bình Tân): 442 listings — price slicing
+2026-07-13 10:46:45,770 INFO   [128/257] Phường Bình Hưng Hoà B              Quận Bình Tân             → 50 ads
+2026-07-13 10:46:47,102 INFO   ward Phường Bình Hưng Hoà A (Quận Bình Tân): 534 listings — price slicing
+2026-07-13 10:46:55,988 INFO   [129/257] Phường Bình Hưng Hoà A              Quận Bình Tân             → 50 ads
+2026-07-13 10:46:57,194 INFO   ward Phường Bình Trị Đông (Quận Bình Tân): 750 listings — price slicing
+2026-07-13 10:47:06,764 INFO   [130/257] Phường Bình Trị Đông                Quận Bình Tân             → 50 ads
+2026-07-13 10:47:08,963 INFO   ward Phường 1 (Quận Bình Thạnh): 89 listings — price slicing
+2026-07-13 10:47:18,356 INFO   [131/257] Phường 1                            Quận Bình Thạnh           → 50 ads
+2026-07-13 10:47:19,688 INFO   ward Phường 25 (Quận Bình Thạnh): 190 listings — price slicing
+2026-07-13 10:47:29,057 INFO   [132/257] Phường 25                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:47:30,469 INFO   ward Phường 6 (Quận Bình Thạnh): 81 listings — price slicing
+2026-07-13 10:47:39,583 INFO   [133/257] Phường 6                            Quận Bình Thạnh           → 50 ads
+2026-07-13 10:47:40,943 INFO   ward Phường 22 (Quận Bình Thạnh): 70 listings — price slicing
+2026-07-13 10:47:50,043 INFO   [134/257] Phường 22                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:47:51,291 INFO   ward Phường 11 (Quận Bình Thạnh): 323 listings — price slicing
+2026-07-13 10:48:00,216 INFO   [135/257] Phường 11                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:48:01,563 INFO   ward Phường 26 (Quận Bình Thạnh): 139 listings — price slicing
+2026-07-13 10:48:10,519 INFO   [136/257] Phường 26                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:48:11,898 INFO   ward Phường 2 (Quận Bình Thạnh): 77 listings — price slicing
+2026-07-13 10:48:20,728 INFO   [137/257] Phường 2                            Quận Bình Thạnh           → 50 ads
+2026-07-13 10:48:21,768 INFO   [138/257] Phường 28                           Quận Bình Thạnh           → 17 ads
+2026-07-13 10:48:23,138 INFO   ward Phường 3 (Quận Bình Thạnh): 101 listings — price slicing
+2026-07-13 10:48:32,047 INFO   [139/257] Phường 3                            Quận Bình Thạnh           → 50 ads
+2026-07-13 10:48:33,394 INFO   ward Phường 12 (Quận Bình Thạnh): 220 listings — price slicing
+2026-07-13 10:48:42,407 INFO   [140/257] Phường 12                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:48:43,748 INFO   ward Phường 13 (Quận Bình Thạnh): 276 listings — price slicing
+2026-07-13 10:48:52,686 INFO   [141/257] Phường 13                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:48:54,033 INFO   ward Phường 17 (Quận Bình Thạnh): 78 listings — price slicing
+2026-07-13 10:49:03,096 INFO   [142/257] Phường 17                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:49:04,418 INFO   ward Phường 5 (Quận Bình Thạnh): 175 listings — price slicing
+2026-07-13 10:49:13,370 INFO   [143/257] Phường 5                            Quận Bình Thạnh           → 50 ads
+2026-07-13 10:49:14,680 INFO   ward Phường 21 (Quận Bình Thạnh): 74 listings — price slicing
+2026-07-13 10:49:23,916 INFO   [144/257] Phường 21                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:49:25,311 INFO   ward Phường 19 (Quận Bình Thạnh): 61 listings — price slicing
+2026-07-13 10:49:35,157 INFO   [145/257] Phường 19                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:49:36,427 INFO   ward Phường 24 (Quận Bình Thạnh): 74 listings — price slicing
+2026-07-13 10:49:45,317 INFO   [146/257] Phường 24                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:49:46,847 INFO   ward Phường 7 (Quận Bình Thạnh): 126 listings — price slicing
+2026-07-13 10:49:55,962 INFO   [147/257] Phường 7                            Quận Bình Thạnh           → 50 ads
+2026-07-13 10:49:57,405 INFO   ward Phường 15 (Quận Bình Thạnh): 51 listings — price slicing
+2026-07-13 10:50:06,411 INFO   [148/257] Phường 15                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:50:07,948 INFO   ward Phường 14 (Quận Bình Thạnh): 115 listings — price slicing
+2026-07-13 10:50:17,076 INFO   [149/257] Phường 14                           Quận Bình Thạnh           → 50 ads
+2026-07-13 10:50:18,360 INFO   ward Phường 10 (Quận Gò Vấp): 343 listings — price slicing
+2026-07-13 10:50:27,435 INFO   [150/257] Phường 10                           Quận Gò Vấp               → 50 ads
+2026-07-13 10:50:28,835 INFO   ward Phường 14 (Quận Gò Vấp): 426 listings — price slicing
+2026-07-13 10:50:38,861 INFO   [151/257] Phường 14                           Quận Gò Vấp               → 50 ads
+2026-07-13 10:50:40,251 INFO   ward Phường 1 (Quận Gò Vấp): 113 listings — price slicing
+2026-07-13 10:50:49,310 INFO   [152/257] Phường 1                            Quận Gò Vấp               → 50 ads
+2026-07-13 10:50:50,668 INFO   ward Phường 12 (Quận Gò Vấp): 502 listings — price slicing
+2026-07-13 10:50:59,535 INFO   [153/257] Phường 12                           Quận Gò Vấp               → 50 ads
+2026-07-13 10:51:00,898 INFO   ward Phường 5 (Quận Gò Vấp): 213 listings — price slicing
+2026-07-13 10:51:10,061 INFO   [154/257] Phường 5                            Quận Gò Vấp               → 50 ads
+2026-07-13 10:51:11,341 INFO   ward Phường 9 (Quận Gò Vấp): 214 listings — price slicing
+2026-07-13 10:51:20,246 INFO   [155/257] Phường 9                            Quận Gò Vấp               → 50 ads
+2026-07-13 10:51:21,515 INFO   ward Phường 3 (Quận Gò Vấp): 232 listings — price slicing
+2026-07-13 10:51:30,654 INFO   [156/257] Phường 3                            Quận Gò Vấp               → 50 ads
+2026-07-13 10:51:31,928 INFO   ward Phường 6 (Quận Gò Vấp): 131 listings — price slicing
+2026-07-13 10:51:41,076 INFO   [157/257] Phường 6                            Quận Gò Vấp               → 50 ads
+2026-07-13 10:51:42,507 INFO   ward Phường 7 (Quận Gò Vấp): 139 listings — price slicing
+2026-07-13 10:51:51,574 INFO   [158/257] Phường 7                            Quận Gò Vấp               → 50 ads
+2026-07-13 10:51:53,149 INFO   ward Phường 15 (Quận Gò Vấp): 140 listings — price slicing
+2026-07-13 10:52:02,374 INFO   [159/257] Phường 15                           Quận Gò Vấp               → 50 ads
+2026-07-13 10:52:03,819 INFO   ward Phường 16 (Quận Gò Vấp): 304 listings — price slicing
+2026-07-13 10:52:12,851 INFO   [160/257] Phường 16                           Quận Gò Vấp               → 50 ads
+2026-07-13 10:52:14,196 INFO   ward Phường 11 (Quận Gò Vấp): 344 listings — price slicing
+2026-07-13 10:52:24,234 INFO   [161/257] Phường 11                           Quận Gò Vấp               → 50 ads
+2026-07-13 10:52:25,766 INFO   ward Phường 4 (Quận Gò Vấp): 57 listings — price slicing
+2026-07-13 10:52:35,046 INFO   [162/257] Phường 4                            Quận Gò Vấp               → 50 ads
+2026-07-13 10:52:36,340 INFO   ward Phường 8 (Quận Gò Vấp): 288 listings — price slicing
+2026-07-13 10:52:45,408 INFO   [163/257] Phường 8                            Quận Gò Vấp               → 50 ads
+2026-07-13 10:52:46,779 INFO   ward Phường 13 (Quận Phú Nhuận): 89 listings — price slicing
+2026-07-13 10:52:55,968 INFO   [164/257] Phường 13                           Quận Phú Nhuận            → 50 ads
+2026-07-13 10:52:57,493 INFO   ward Phường 7 (Quận Phú Nhuận): 132 listings — price slicing
+2026-07-13 10:53:06,526 INFO   [165/257] Phường 7                            Quận Phú Nhuận            → 50 ads
+2026-07-13 10:53:08,050 INFO   ward Phường 9 (Quận Phú Nhuận): 74 listings — price slicing
+2026-07-13 10:53:17,323 INFO   [166/257] Phường 9                            Quận Phú Nhuận            → 50 ads
+2026-07-13 10:53:18,607 INFO   ward Phường 2 (Quận Phú Nhuận): 116 listings — price slicing
+2026-07-13 10:53:27,922 INFO   [167/257] Phường 2                            Quận Phú Nhuận            → 50 ads
+2026-07-13 10:53:29,397 INFO   ward Phường 5 (Quận Phú Nhuận): 88 listings — price slicing
+2026-07-13 10:53:38,419 INFO   [168/257] Phường 5                            Quận Phú Nhuận            → 50 ads
+2026-07-13 10:53:39,710 INFO   ward Phường 1 (Quận Phú Nhuận): 82 listings — price slicing
+2026-07-13 10:53:48,724 INFO   [169/257] Phường 1                            Quận Phú Nhuận            → 50 ads
+2026-07-13 10:53:50,055 INFO   ward Phường 8 (Quận Phú Nhuận): 54 listings — price slicing
+2026-07-13 10:53:59,016 INFO   [170/257] Phường 8                            Quận Phú Nhuận            → 50 ads
+2026-07-13 10:54:00,431 INFO   [171/257] Phường 3                            Quận Phú Nhuận            → 50 ads
+2026-07-13 10:54:01,726 INFO   [172/257] Phường 17                           Quận Phú Nhuận            → 37 ads
+2026-07-13 10:54:03,004 INFO   ward Phường 11 (Quận Phú Nhuận): 82 listings — price slicing
+2026-07-13 10:54:11,984 INFO   [173/257] Phường 11                           Quận Phú Nhuận            → 50 ads
+2026-07-13 10:54:13,255 INFO   ward Phường 15 (Quận Phú Nhuận): 64 listings — price slicing
+2026-07-13 10:54:22,304 INFO   [174/257] Phường 15                           Quận Phú Nhuận            → 50 ads
+2026-07-13 10:54:23,589 INFO   ward Phường 10 (Quận Tân Bình): 297 listings — price slicing
+2026-07-13 10:54:32,628 INFO   [175/257] Phường 10                           Quận Tân Bình             → 50 ads
+2026-07-13 10:54:33,980 INFO   ward Phường 8 (Quận Tân Bình): 90 listings — price slicing
+2026-07-13 10:54:42,824 INFO   [176/257] Phường 8                            Quận Tân Bình             → 50 ads
+2026-07-13 10:54:44,249 INFO   ward Phường 2 (Quận Tân Bình): 129 listings — price slicing
+2026-07-13 10:54:54,078 INFO   [177/257] Phường 2                            Quận Tân Bình             → 50 ads
+2026-07-13 10:54:55,565 INFO   ward Phường 12 (Quận Tân Bình): 173 listings — price slicing
+2026-07-13 10:55:04,978 INFO   [178/257] Phường 12                           Quận Tân Bình             → 50 ads
+2026-07-13 10:55:06,342 INFO   ward Phường 4 (Quận Tân Bình): 116 listings — price slicing
+2026-07-13 10:55:15,590 INFO   [179/257] Phường 4                            Quận Tân Bình             → 50 ads
+2026-07-13 10:55:17,281 INFO   [180/257] Phường 7                            Quận Tân Bình             → 45 ads
+2026-07-13 10:55:18,559 INFO   ward Phường 1 (Quận Tân Bình): 78 listings — price slicing
+2026-07-13 10:55:27,496 INFO   [181/257] Phường 1                            Quận Tân Bình             → 50 ads
+2026-07-13 10:55:28,849 INFO   ward Phường 15 (Quận Tân Bình): 466 listings — price slicing
+2026-07-13 10:55:37,890 INFO   [182/257] Phường 15                           Quận Tân Bình             → 50 ads
+2026-07-13 10:55:39,503 INFO   ward Phường 13 (Quận Tân Bình): 145 listings — price slicing
+2026-07-13 10:55:48,634 INFO   [183/257] Phường 13                           Quận Tân Bình             → 50 ads
+2026-07-13 10:55:49,874 INFO   ward Phường 9 (Quận Tân Bình): 85 listings — price slicing
+2026-07-13 10:55:58,844 INFO   [184/257] Phường 9                            Quận Tân Bình             → 50 ads
+2026-07-13 10:56:00,051 INFO   ward Phường 14 (Quận Tân Bình): 163 listings — price slicing
+2026-07-13 10:56:09,815 INFO   [185/257] Phường 14                           Quận Tân Bình             → 50 ads
+2026-07-13 10:56:11,162 INFO   ward Phường Phú Thạnh (Quận Tân Phú): 305 listings — price slicing
+2026-07-13 10:56:20,233 INFO   [186/257] Phường Phú Thạnh                    Quận Tân Phú              → 50 ads
+2026-07-13 10:56:21,477 INFO   ward Phường Sơn Kỳ (Quận Tân Phú): 162 listings — price slicing
+2026-07-13 10:56:30,568 INFO   [187/257] Phường Sơn Kỳ                       Quận Tân Phú              → 50 ads
+2026-07-13 10:56:31,859 INFO   ward Phường Phú Trung (Quận Tân Phú): 176 listings — price slicing
+2026-07-13 10:56:40,749 INFO   [188/257] Phường Phú Trung                    Quận Tân Phú              → 50 ads
+2026-07-13 10:56:42,025 INFO   ward Phường Hiệp Tân (Quận Tân Phú): 154 listings — price slicing
+2026-07-13 10:56:51,609 INFO   [189/257] Phường Hiệp Tân                     Quận Tân Phú              → 50 ads
+2026-07-13 10:56:52,938 INFO   ward Phường Tân Quý (Quận Tân Phú): 354 listings — price slicing
+2026-07-13 10:57:01,787 INFO   [190/257] Phường Tân Quý                      Quận Tân Phú              → 50 ads
+2026-07-13 10:57:03,068 INFO   ward Phường Hòa Thạnh (Quận Tân Phú): 86 listings — price slicing
+2026-07-13 10:57:13,956 INFO   [191/257] Phường Hòa Thạnh                    Quận Tân Phú              → 50 ads
+2026-07-13 10:57:15,489 INFO   ward Phường Tây Thạnh (Quận Tân Phú): 462 listings — price slicing
+2026-07-13 10:57:25,896 INFO   [192/257] Phường Tây Thạnh                    Quận Tân Phú              → 50 ads
+2026-07-13 10:57:27,248 INFO   ward Phường Phú Thọ Hòa (Quận Tân Phú): 403 listings — price slicing
+2026-07-13 10:57:36,377 INFO   [193/257] Phường Phú Thọ Hòa                  Quận Tân Phú              → 50 ads
+2026-07-13 10:57:37,628 INFO   ward Phường Tân Sơn Nhì (Quận Tân Phú): 413 listings — price slicing
+2026-07-13 10:57:46,515 INFO   [194/257] Phường Tân Sơn Nhì                  Quận Tân Phú              → 50 ads
+2026-07-13 10:57:47,717 INFO   ward Phường Tân Thới Hòa (Quận Tân Phú): 88 listings — price slicing
+2026-07-13 10:57:56,657 INFO   [195/257] Phường Tân Thới Hòa                 Quận Tân Phú              → 50 ads
+2026-07-13 10:57:57,906 INFO   ward Phường Tân Thành (Quận Tân Phú): 122 listings — price slicing
+2026-07-13 10:58:07,004 INFO   [196/257] Phường Tân Thành                    Quận Tân Phú              → 50 ads
+2026-07-13 10:58:08,196 INFO   [197/257] Xã Phạm Văn Hai                     Huyện Bình Chánh          → 22 ads
+2026-07-13 10:58:09,284 INFO   [198/257] Thị trấn Tân Túc                    Huyện Bình Chánh          → 20 ads
+2026-07-13 10:58:10,675 INFO   ward Xã Vĩnh Lộc B (Huyện Bình Chánh): 141 listings — price slicing
+2026-07-13 10:58:19,625 INFO   [199/257] Xã Vĩnh Lộc B                       Huyện Bình Chánh          → 50 ads
+2026-07-13 10:58:20,803 INFO   ward Xã Phong Phú (Huyện Bình Chánh): 108 listings — price slicing
+2026-07-13 10:58:29,857 INFO   [200/257] Xã Phong Phú                        Huyện Bình Chánh          → 50 ads
+2026-07-13 10:58:31,447 INFO   [201/257] Xã Bình Chánh                       Huyện Bình Chánh          → 50 ads
+2026-07-13 10:58:32,685 INFO   ward Xã Bình Hưng (Huyện Bình Chánh): 197 listings — price slicing
+2026-07-13 10:58:41,586 INFO   [202/257] Xã Bình Hưng                        Huyện Bình Chánh          → 50 ads
+2026-07-13 10:58:42,698 INFO   [203/257] Xã Đa Phước                         Huyện Bình Chánh          → 26 ads
+2026-07-13 10:58:44,049 INFO   ward Xã Vĩnh Lộc A (Huyện Bình Chánh): 151 listings — price slicing
+2026-07-13 10:58:52,935 INFO   [204/257] Xã Vĩnh Lộc A                       Huyện Bình Chánh          → 50 ads
+2026-07-13 10:58:53,980 INFO   [205/257] Xã Quy Đức                          Huyện Bình Chánh          → 15 ads
+2026-07-13 10:58:55,131 INFO   [206/257] Xã An Phú Tây                       Huyện Bình Chánh          → 22 ads
+2026-07-13 10:58:56,425 INFO   [207/257] Xã Tân Kiên                         Huyện Bình Chánh          → 38 ads
+2026-07-13 10:58:57,437 INFO   [208/257] Xã Tân Quý Tây                      Huyện Bình Chánh          → 15 ads
+2026-07-13 10:58:58,792 INFO   ward Xã Tân Thông Hội (Huyện Củ Chi): 61 listings — price slicing
+2026-07-13 10:59:08,077 INFO   [209/257] Xã Tân Thông Hội                    Huyện Củ Chi              → 50 ads
+2026-07-13 10:59:09,403 INFO   ward Xã Tân Phú Trung (Huyện Củ Chi): 51 listings — price slicing
+2026-07-13 10:59:18,422 INFO   [210/257] Xã Tân Phú Trung                    Huyện Củ Chi              → 50 ads
+2026-07-13 10:59:19,432 INFO   [211/257] Xã Phú Hòa Đông                     Huyện Củ Chi              → 9 ads
+2026-07-13 10:59:20,492 INFO   [212/257] Xã Phước Vĩnh An                    Huyện Củ Chi              → 10 ads
+2026-07-13 10:59:21,425 INFO   [213/257] Xã Nhuận Đức                        Huyện Củ Chi              → 3 ads
+2026-07-13 10:59:22,587 INFO   [214/257] Xã Tân An Hội                       Huyện Củ Chi              → 35 ads
+2026-07-13 10:59:23,516 INFO   [215/257] Xã Phú Mỹ Hưng                      Huyện Củ Chi              → 2 ads
+2026-07-13 10:59:24,869 INFO   [216/257] Xã Bình Mỹ                          Huyện Củ Chi              → 44 ads
+2026-07-13 10:59:25,905 INFO   [217/257] Thị trấn Củ Chi                     Huyện Củ Chi              → 13 ads
+2026-07-13 10:59:26,940 INFO   [218/257] Xã Thái Mỹ                          Huyện Củ Chi              → 15 ads
+2026-07-13 10:59:27,905 INFO   [219/257] Xã An Nhơn Tây                      Huyện Củ Chi              → 6 ads
+2026-07-13 10:59:29,087 INFO   [220/257] Xã Trung An                         Huyện Củ Chi              → 10 ads
+2026-07-13 10:59:30,197 INFO   [221/257] Xã Phước Thạnh                      Huyện Củ Chi              → 7 ads
+2026-07-13 10:59:31,220 INFO   [222/257] Xã Phạm Văn Cội                     Huyện Củ Chi              → 1 ads
+2026-07-13 10:59:32,816 INFO   [223/257] Xã Tân Thạnh Đông                   Huyện Củ Chi              → 33 ads
+2026-07-13 10:59:33,831 INFO   [224/257] Xã Trung Lập Hạ                     Huyện Củ Chi              → 6 ads
+2026-07-13 10:59:35,429 INFO   ward Xã Đông Thạnh (Huyện Hóc Môn): 185 listings — price slicing
+2026-07-13 10:59:44,676 INFO   [225/257] Xã Đông Thạnh                       Huyện Hóc Môn             → 50 ads
+2026-07-13 10:59:46,127 INFO   ward Xã Bà Điểm (Huyện Hóc Môn): 235 listings — price slicing
+2026-07-13 10:59:55,143 INFO   [226/257] Xã Bà Điểm                          Huyện Hóc Môn             → 50 ads
+2026-07-13 10:59:56,196 INFO   [227/257] Xã Nhị Bình                         Huyện Hóc Môn             → 11 ads
+2026-07-13 10:59:57,891 INFO   ward Xã Tân Hiệp (Huyện Hóc Môn): 66 listings — price slicing
+2026-07-13 11:00:07,308 INFO   [228/257] Xã Tân Hiệp                         Huyện Hóc Môn             → 50 ads
+2026-07-13 11:00:08,805 INFO   ward Xã Xuân Thới Sơn (Huyện Hóc Môn): 139 listings — price slicing
+2026-07-13 11:00:18,272 INFO   [229/257] Xã Xuân Thới Sơn                    Huyện Hóc Môn             → 50 ads
+2026-07-13 11:00:19,684 INFO   ward Xã Xuân Thới Thượng (Huyện Hóc Môn): 91 listings — price slicing
+2026-07-13 11:00:28,522 INFO   [230/257] Xã Xuân Thới Thượng                 Huyện Hóc Môn             → 50 ads
+2026-07-13 11:00:30,332 INFO   ward Xã Xuân Thới Đông (Huyện Hóc Môn): 60 listings — price slicing
+2026-07-13 11:00:39,167 INFO   [231/257] Xã Xuân Thới Đông                   Huyện Hóc Môn             → 50 ads
+2026-07-13 11:00:40,665 INFO   ward Xã Thới Tam Thôn (Huyện Hóc Môn): 157 listings — price slicing
+2026-07-13 11:00:49,572 INFO   [232/257] Xã Thới Tam Thôn                    Huyện Hóc Môn             → 50 ads
+2026-07-13 11:00:50,856 INFO   ward Xã Tân Xuân (Huyện Hóc Môn): 57 listings — price slicing
+2026-07-13 11:00:59,863 INFO   [233/257] Xã Tân Xuân                         Huyện Hóc Môn             → 50 ads
+2026-07-13 11:01:01,460 INFO   [234/257] Xã Trung Chánh                      Huyện Hóc Môn             → 40 ads
+2026-07-13 11:01:02,703 INFO   [235/257] Xã Tân Thới Nhì                     Huyện Hóc Môn             → 26 ads
+2026-07-13 11:01:04,275 INFO   ward Thị trấn Hóc Môn (Huyện Hóc Môn): 56 listings — price slicing
+2026-07-13 11:01:13,244 INFO   [236/257] Thị trấn Hóc Môn                    Huyện Hóc Môn             → 50 ads
+2026-07-13 11:01:14,762 INFO   ward Phường An Phú (Quận 2 cũ) (Thành phố Thủ Đức): 124 listings — price slicing
+2026-07-13 11:01:23,670 INFO   [237/257] Phường An Phú (Quận 2 cũ)           Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:01:25,030 INFO   ward Phường Hiệp Bình Phước (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 305 listings — price slicing
+2026-07-13 11:01:34,039 INFO   [238/257] Phường Hiệp Bình Phước (Quận Thủ Đức cũ) Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:01:35,375 INFO   ward Phường Hiệp Bình Chánh (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 490 listings — price slicing
+2026-07-13 11:01:44,366 INFO   [239/257] Phường Hiệp Bình Chánh (Quận Thủ Đức cũ) Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:01:45,769 INFO   ward Phường Tam Bình (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 92 listings — price slicing
+2026-07-13 11:01:55,122 INFO   [240/257] Phường Tam Bình (Quận Thủ Đức cũ)   Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:01:56,549 INFO   ward Phường Phú Hữu (Quận 9 cũ) (Thành phố Thủ Đức): 188 listings — price slicing
+2026-07-13 11:02:05,758 INFO   [241/257] Phường Phú Hữu (Quận 9 cũ)          Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:02:07,394 INFO   ward Phường Tăng Nhơn Phú A (Quận 9 cũ) (Thành phố Thủ Đức): 162 listings — price slicing
+2026-07-13 11:02:16,260 INFO   [242/257] Phường Tăng Nhơn Phú A (Quận 9 cũ)  Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:02:17,570 INFO   ward Phường Trường Thọ (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 178 listings — price slicing
+2026-07-13 11:02:27,215 INFO   [243/257] Phường Trường Thọ (Quận Thủ Đức cũ) Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:02:28,565 INFO   ward Phường Linh Trung (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 104 listings — price slicing
+2026-07-13 11:02:37,891 INFO   [244/257] Phường Linh Trung (Quận Thủ Đức cũ) Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:02:39,142 INFO   ward Phường Long Thạnh Mỹ (Quận 9 cũ) (Thành phố Thủ Đức): 53 listings — price slicing
+2026-07-13 11:02:48,267 INFO   [245/257] Phường Long Thạnh Mỹ (Quận 9 cũ)    Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:02:49,739 INFO   ward Phường Phước Long A (Quận 9 cũ) (Thành phố Thủ Đức): 63 listings — price slicing
+2026-07-13 11:02:58,822 INFO   [246/257] Phường Phước Long A (Quận 9 cũ)     Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:03:00,270 INFO   [247/257] Phường Bình Thọ (Quận Thủ Đức cũ)   Thành phố Thủ Đức         → 33 ads
+2026-07-13 11:03:01,780 INFO   ward Phường Cát Lái (Quận 2 cũ) (Thành phố Thủ Đức): 51 listings — price slicing
+2026-07-13 11:03:10,591 INFO   [248/257] Phường Cát Lái (Quận 2 cũ)          Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:03:11,948 INFO   [249/257] Phường Tam Phú (Quận Thủ Đức cũ)    Thành phố Thủ Đức         → 41 ads
+2026-07-13 11:03:13,442 INFO   ward Phường Phước Long B (Quận 9 cũ) (Thành phố Thủ Đức): 263 listings — price slicing
+2026-07-13 11:03:22,556 INFO   [250/257] Phường Phước Long B (Quận 9 cũ)     Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:03:23,917 INFO   ward Phường Trường Thạnh (Quận 9 cũ) (Thành phố Thủ Đức): 54 listings — price slicing
+2026-07-13 11:03:32,977 INFO   [251/257] Phường Trường Thạnh (Quận 9 cũ)     Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:03:34,251 INFO   ward Phường Thảo Điền (Quận 2 cũ) (Thành phố Thủ Đức): 92 listings — price slicing
+2026-07-13 11:03:43,348 INFO   [252/257] Phường Thảo Điền (Quận 2 cũ)        Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:03:44,709 INFO   [253/257] Phường Thạnh Mỹ Lợi (Quận 2 cũ)     Thành phố Thủ Đức         → 42 ads
+2026-07-13 11:03:46,346 INFO   ward Phường Long Trường (Quận 9 cũ) (Thành phố Thủ Đức): 175 listings — price slicing
+2026-07-13 11:03:55,899 INFO   [254/257] Phường Long Trường (Quận 9 cũ)      Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:03:57,243 INFO   ward Phường An Khánh (Quận 2 cũ) (Thành phố Thủ Đức): 199 listings — price slicing
+2026-07-13 11:04:06,720 INFO   [255/257] Phường An Khánh (Quận 2 cũ)         Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:04:08,013 INFO   ward Phường Linh Tây (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 91 listings — price slicing
+2026-07-13 11:04:17,306 INFO   [256/257] Phường Linh Tây (Quận Thủ Đức cũ)   Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:04:18,759 INFO   ward Phường Linh Đông (Quận Thủ Đức cũ) (Thành phố Thủ Đức): 145 listings — price slicing
+2026-07-13 11:04:27,826 INFO   [257/257] Phường Linh Đông (Quận Thủ Đức cũ)  Thành phố Thủ Đức         → 50 ads
+2026-07-13 11:04:28,627 INFO   Category nha_rieng done: 10635 upserted
+2026-07-13 11:04:28,628 INFO 
+Done. Total upserted: 13955 → /home/huyhoang/dev/hcmc-land/listings.db
