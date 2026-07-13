@@ -1,0 +1,10 @@
+2026-07-13 13:33:49,135 INFO 
+============================================================
+2026-07-13 13:33:49,136 INFO Category: 2010 (car)
+2026-07-13 13:33:49,136 INFO   Discovering wards...
+2026-07-13 13:35:09,972 INFO   Discovered 766 wards for cg=2010
+2026-07-13 13:35:33,611 INFO   [20/766] Thị trấn Đức Phong             Huyện Bù Đăng             → 1
+2026-07-13 13:35:59,011 INFO   [40/766] Phường Long Bình Tân           Thành phố Biên Hòa        → 12
+2026-07-13 13:36:11,133 INFO   [49] Phường Long Bình (Thành phố Biên Hòa): 69 → price slicing
+2026-07-13 13:36:33,493 INFO   [60/766] Phường 4                       Thành phố Tây Ninh        → 12
+2026-07-13 13:36:56,954 INFO   [80/766] Thị trấn Tân Châu              Huyện Tân Châu            → 2

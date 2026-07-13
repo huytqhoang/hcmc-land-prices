@@ -23,11 +23,20 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Scrape listings
+      - name: Scrape real estate listings
         run: python scraper.py
 
-      - name: Push to Supabase
+      - name: Push real estate to Supabase
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
         run: python push_to_supabase.py
+
+      - name: Scrape products (cars/bikes/MacBooks)
+        run: python product_scraper.py
+
+      - name: Push products to Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: python push_products_to_supabase.py
