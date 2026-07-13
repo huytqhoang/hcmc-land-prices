@@ -1,0 +1,11 @@
+listings.db
+*.pyc
+__pycache__/
+.env
+scraper.log
+discovered_regions.json
+web/.next/
+web/node_modules/
+web/.env.local
+supabase/.temp/
+web/supabase/

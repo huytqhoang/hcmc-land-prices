@@ -119,6 +119,13 @@ def init_db(conn: sqlite3.Connection) -> None:
             list_time        INTEGER,
             scraped_at       TEXT
         );
+    """)
+    # Migrate: add region columns if they don't exist (old DB compat)
+    existing = {r[1] for r in conn.execute("PRAGMA table_info(listings)")}
+    for col, typedef in [("region_code", "INTEGER"), ("region_name", "TEXT")]:
+        if col not in existing:
+            conn.execute(f"ALTER TABLE listings ADD COLUMN {col} {typedef}")
+    conn.executescript("""
         CREATE INDEX IF NOT EXISTS idx_region   ON listings (region_code);
         CREATE INDEX IF NOT EXISTS idx_district ON listings (district_code);
         CREATE INDEX IF NOT EXISTS idx_ward     ON listings (ward_code);
