@@ -1,11 +1,13 @@
 import { NextRequest, NextResponse } from "next/server"
+import { readFileSync } from "fs"
+import { join } from "path"
 import type { WardPrice, DistrictSummary, ApiResponse } from "@/lib/types"
 
 export const dynamic = "force-dynamic"
 
 function useStaticData(): boolean {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL ?? ""
-  return !url || url.includes("your-project")
+  return !url || url.includes("your-project") || url === ""
 }
 
 async function fetchFromSupabase(category: string): Promise<WardPrice[]> {
@@ -23,11 +25,11 @@ async function fetchFromSupabase(category: string): Promise<WardPrice[]> {
   return (data ?? []) as WardPrice[]
 }
 
-async function fetchStatic(category: string): Promise<WardPrice[]> {
+function fetchStatic(category: string): WardPrice[] {
   const slug = category.replace("_", "-")
-  const base = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
-  const res = await fetch(`${base}/data/ward-prices-${slug}.json`, { cache: "force-cache" })
-  return res.json()
+  const filePath = join(process.cwd(), "public", "data", `ward-prices-${slug}.json`)
+  const raw = readFileSync(filePath, "utf-8")
+  return JSON.parse(raw) as WardPrice[]
 }
 
 function buildResponse(wards: WardPrice[]): ApiResponse {
@@ -52,14 +54,12 @@ function buildResponse(wards: WardPrice[]): ApiResponse {
   const all = wards.map(w => w.avg_pm2)
   const sorted = [...all].sort((a, b) => a - b)
   const mid = Math.floor(sorted.length / 2)
-  const city_median = sorted.length % 2 === 0 ? (sorted[mid-1]+sorted[mid])/2 : sorted[mid]
-  const city_avg = all.reduce((a, b) => a + b, 0) / (all.length || 1)
 
   return {
     wards,
     districts,
-    city_avg: Math.round(city_avg * 10) / 10,
-    city_median: Math.round(city_median * 10) / 10,
+    city_avg: Math.round(all.reduce((a, b) => a + b, 0) / (all.length || 1) * 10) / 10,
+    city_median: sorted.length % 2 === 0 ? (sorted[mid-1]+sorted[mid])/2 : sorted[mid],
     updated_at: wards[0]?.updated_at ?? new Date().toISOString(),
   }
 }
@@ -68,12 +68,20 @@ export async function GET(req: NextRequest) {
   const category = req.nextUrl.searchParams.get("category") ?? "dat_nen"
   try {
     const wards = useStaticData()
-      ? await fetchStatic(category)
+      ? fetchStatic(category)
       : await fetchFromSupabase(category)
     return NextResponse.json(buildResponse(wards), {
       headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400" },
     })
   } catch (e) {
-    return NextResponse.json({ error: String(e) }, { status: 500 })
+    // Supabase failed — fall back to static
+    try {
+      const wards = fetchStatic(category)
+      return NextResponse.json(buildResponse(wards), {
+        headers: { "Cache-Control": "public, s-maxage=300" },
+      })
+    } catch {
+      return NextResponse.json({ error: String(e) }, { status: 500 })
+    }
   }
 }
