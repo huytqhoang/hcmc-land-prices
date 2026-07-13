@@ -6,6 +6,8 @@ export interface WardPrice {
   ward_name: string
   district_code: number
   district_name: string
+  region_code: number
+  region_name: string
   category: Category
   avg_pm2: number
   median_pm2: number

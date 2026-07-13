@@ -19,18 +19,30 @@ DB_PATH = "listings.db"
 
 
 def compute_ward_summary(conn: sqlite3.Connection) -> list[dict]:
-    rows = conn.execute("""
-        SELECT ward_code, ward_name, district_code, district_name, category_label,
-               price_m2_million
-        FROM listings
-        WHERE price_m2_million > 0.5 AND price_m2_million < 500
-          AND ward_code IS NOT NULL
-        ORDER BY ward_code, category_label, price_m2_million
-    """).fetchall()
+    # Try new schema with region columns, fall back to old schema
+    try:
+        rows = conn.execute("""
+            SELECT ward_code, ward_name, district_code, district_name, category_label,
+                   price_m2_million, region_code, region_name
+            FROM listings
+            WHERE price_m2_million > 0.5 AND price_m2_million < 500
+              AND ward_code IS NOT NULL
+            ORDER BY ward_code, category_label, price_m2_million
+        """).fetchall()
+        has_region = True
+    except Exception:
+        rows = conn.execute("""
+            SELECT ward_code, ward_name, district_code, district_name, category_label,
+                   price_m2_million, NULL, NULL
+            FROM listings
+            WHERE price_m2_million > 0.5 AND price_m2_million < 500
+              AND ward_code IS NOT NULL
+            ORDER BY ward_code, category_label, price_m2_million
+        """).fetchall()
+        has_region = False
 
-    # Group into {(ward_code, category): [prices]}
     groups: dict[tuple, dict] = {}
-    for ward_code, ward_name, dist_code, dist_name, category, pm2 in rows:
+    for ward_code, ward_name, dist_code, dist_name, category, pm2, rc, rn in rows:
         key = (ward_code, category)
         if key not in groups:
             groups[key] = {
@@ -39,6 +51,8 @@ def compute_ward_summary(conn: sqlite3.Connection) -> list[dict]:
                 "district_code": dist_code,
                 "district_name": dist_name,
                 "category": category,
+                "region_code": rc or 13000,
+                "region_name": rn or "TP Hồ Chí Minh",
                 "prices": [],
             }
         groups[key]["prices"].append(pm2)
@@ -53,6 +67,8 @@ def compute_ward_summary(conn: sqlite3.Connection) -> list[dict]:
             "district_code":  g["district_code"],
             "district_name":  g["district_name"],
             "category":       g["category"],
+            "region_code":    g["region_code"],
+            "region_name":    g["region_name"],
             "avg_pm2":        round(sum(prices) / len(prices), 2),
             "median_pm2":     round(statistics.median(prices), 2),
             "min_pm2":        round(min(prices), 2),

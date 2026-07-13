@@ -1,8 +1,8 @@
 """
-HCMC land/house listing scraper — nhatot.com (gateway.chotot.com)
+Vietnam nationwide land/house listing scraper — nhatot.com (gateway.chotot.com)
 
-Fetches all for-sale property listings in Ho Chi Minh City, paginated by
-district to avoid the 10k result cap. Stores to SQLite.
+Strategy: discover ward codes per region by sampling, then fetch by ward
+(the only filter that bypasses the API's 50-result cap).
 
 Categories:
   1040 = dat nen (land plots) for sale
@@ -11,11 +11,11 @@ Categories:
 
 import sqlite3
 import time
-import json
 import logging
 import sys
 from datetime import datetime
 from pathlib import Path
+from collections import defaultdict
 
 import requests
 
@@ -35,39 +35,57 @@ HEADERS = {
         "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     ),
     "Accept": "application/json",
+    "Origin": "https://www.nhatot.com",
     "Referer": "https://www.nhatot.com/",
 }
 
-PAGE_SIZE = 50     # API hard-caps at 50 regardless of limit param
-DELAY = 0.8        # seconds between requests
+PAGE_SIZE = 50
+DELAY = 1.0
 
-# HCMC region = 13000; district codes discovered from live data + known gaps
+# All confirmed working region codes on nhatot.com (discovered via systematic scan)
+# region_v2 → province/city name
+REGIONS = {
+    2012:  "Đồng Nai",
+    2013:  "Đồng Nai",
+    2014:  "Tây Ninh",
+    3016:  "TP Đà Nẵng",
+    3017:  "TP Đà Nẵng",
+    5024:  "An Giang",
+    5026:  "Vĩnh Long",
+    5027:  "TP Cần Thơ",
+    5029:  "Đồng Tháp",
+    5031:  "An Giang",
+    5032:  "Tây Ninh",
+    6038:  "Quảng Trị",
+    6039:  "Quảng Trị",
+    6040:  "TP Huế",
+    7043:  "Gia Lai",
+    7044:  "Khánh Hòa",
+    7045:  "Khánh Hòa",
+    8049:  "Hà Tĩnh",
+    8050:  "Nghệ An",
+    8051:  "Thanh Hóa",
+    9053:  "Đắk Lắk",
+    9057:  "Lâm Đồng",
+    10059: "Thái Nguyên",
+    10060: "Bắc Ninh",
+    10061: "Cao Bằng",
+    10062: "Tuyên Quang",
+    10063: "Lạng Sơn",
+    10064: "Thái Nguyên",
+    10065: "Tuyên Quang",
+    10130: "Quảng Ninh",
+    11070: "Sơn La",
+    12000: "TP Hà Nội",
+    13000: "TP Hồ Chí Minh",
+}
+
+# HCMC district codes for finer ward discovery
 HCMC_DISTRICTS = {
-    13094: "Quận 1",
-    13095: "Quận 2 (cũ)",  # now part of Thủ Đức
-    13096: "Quận 3",
-    13097: "Quận 5",
-    13098: "Quận 9 (cũ)",  # now part of Thủ Đức
-    13099: "Quận 4",
-    13100: "Quận Thủ Đức (cũ)",  # now part of Thủ Đức
-    13101: "Quận 6",
-    13102: "Quận 7",
-    13103: "Quận 8",
-    13104: "Huyện Cần Giờ",
-    13105: "Quận 10",
-    13106: "Quận 11",
-    13107: "Quận 12",
-    13108: "Quận Bình Tân",
-    13109: "Quận Bình Thạnh",
-    13110: "Quận Gò Vấp",
-    13111: "Quận Phú Nhuận",
-    13112: "Quận Tân Bình",
-    13113: "Quận Tân Phú",
-    13114: "Huyện Bình Chánh",
-    13115: "Huyện Nhà Bè",
-    13116: "Huyện Củ Chi",
-    13117: "Huyện Hóc Môn",
-    13119: "Thành phố Thủ Đức",
+    13094, 13095, 13096, 13097, 13098, 13099, 13100,
+    13101, 13102, 13103, 13104, 13105, 13106, 13107,
+    13108, 13109, 13110, 13111, 13112, 13113, 13114,
+    13115, 13116, 13117, 13119,
 }
 
 CATEGORIES = {
@@ -82,23 +100,26 @@ DB_PATH = Path(__file__).parent / "listings.db"
 def init_db(conn: sqlite3.Connection) -> None:
     conn.executescript("""
         CREATE TABLE IF NOT EXISTS listings (
-            ad_id           INTEGER PRIMARY KEY,
-            category        INTEGER,
-            category_label  TEXT,
-            district_code   INTEGER,
-            district_name   TEXT,
-            ward_code       INTEGER,
-            ward_name       TEXT,
-            street_name     TEXT,
-            price_vnd       INTEGER,
+            ad_id            INTEGER PRIMARY KEY,
+            category         INTEGER,
+            category_label   TEXT,
+            region_code      INTEGER,
+            region_name      TEXT,
+            district_code    INTEGER,
+            district_name    TEXT,
+            ward_code        INTEGER,
+            ward_name        TEXT,
+            street_name      TEXT,
+            price_vnd        INTEGER,
             price_m2_million REAL,
-            area_m2         REAL,
-            latitude        REAL,
-            longitude       REAL,
-            subject         TEXT,
-            list_time       INTEGER,
-            scraped_at      TEXT
+            area_m2          REAL,
+            latitude         REAL,
+            longitude        REAL,
+            subject          TEXT,
+            list_time        INTEGER,
+            scraped_at       TEXT
         );
+        CREATE INDEX IF NOT EXISTS idx_region   ON listings (region_code);
         CREATE INDEX IF NOT EXISTS idx_district ON listings (district_code);
         CREATE INDEX IF NOT EXISTS idx_ward     ON listings (ward_code);
         CREATE INDEX IF NOT EXISTS idx_cat      ON listings (category);
@@ -106,7 +127,8 @@ def init_db(conn: sqlite3.Connection) -> None:
     conn.commit()
 
 
-def upsert_ads(conn: sqlite3.Connection, ads: list[dict], category: int, label: str) -> int:
+def upsert_ads(conn: sqlite3.Connection, ads: list[dict], category: int,
+               label: str, region_code: int, region_name: str) -> int:
     scraped_at = datetime.utcnow().isoformat()
     rows = []
     for ad in ads:
@@ -114,6 +136,8 @@ def upsert_ads(conn: sqlite3.Connection, ads: list[dict], category: int, label: 
             ad.get("ad_id") or ad.get("list_id"),
             category,
             label,
+            region_code,
+            region_name,
             ad.get("area_v2"),
             ad.get("area_name"),
             ad.get("ward"),
@@ -129,51 +153,78 @@ def upsert_ads(conn: sqlite3.Connection, ads: list[dict], category: int, label: 
             scraped_at,
         ))
     conn.executemany("""
-        INSERT OR REPLACE INTO listings VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+        INSERT OR REPLACE INTO listings VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
     """, rows)
     conn.commit()
     return len(rows)
 
 
-# ── API calls ─────────────────────────────────────────────────────────────────
+# ── API ───────────────────────────────────────────────────────────────────────
 
 def fetch_page(session: requests.Session, params: dict) -> dict:
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             r = session.get(API_URL, params=params, headers=HEADERS, timeout=15)
+            if r.status_code == 429 or "error code: 1015" in r.text:
+                wait = 60 * (attempt + 1)
+                log.warning(f"Rate limited — waiting {wait}s")
+                time.sleep(wait)
+                continue
             r.raise_for_status()
             return r.json()
         except Exception as e:
             log.warning(f"attempt {attempt+1} failed: {e}")
-            time.sleep(3 * (attempt + 1))
+            time.sleep(5 * (attempt + 1))
     return {"ads": [], "total": 0}
 
 
-def discover_wards(session: requests.Session, conn: sqlite3.Connection) -> dict[int, tuple[int, str, str]]:
+def discover_wards(session: requests.Session, conn: sqlite3.Connection
+                   ) -> dict[int, tuple[int, str, str, int, str]]:
     """
-    Build a map of ward_code → (district_code, district_name, ward_name).
-
-    Strategy: sample the first page of each district × category combo to
-    collect ward codes, then add any already stored in the DB.
-    The ward filter is the only one that avoids the API's 50-result cap.
+    Build ward_code → (district_code, district_name, ward_name, region_code, region_name).
+    Seeds from DB, then samples each known region + HCMC districts.
     """
-    wards: dict[int, tuple[int, str, str]] = {}
+    wards: dict[int, tuple] = {}
 
-    # Seed from existing DB rows
-    for row in conn.execute("SELECT DISTINCT ward_code, district_code, district_name, ward_name FROM listings WHERE ward_code IS NOT NULL"):
-        wards[row[0]] = (row[1], row[2], row[3])
+    # Seed from existing DB
+    for row in conn.execute("""
+        SELECT DISTINCT ward_code, district_code, district_name, ward_name,
+                        region_code, region_name
+        FROM listings WHERE ward_code IS NOT NULL
+    """):
+        wards[row[0]] = (row[1], row[2], row[3], row[4] or 13000, row[5] or "TP Hồ Chí Minh")
 
-    # Sample one page per district × broader category to catch new wards
-    for dist_code, dist_name in HCMC_DISTRICTS.items():
-        params = {"area_v2": dist_code, "cg": 1000, "limit": PAGE_SIZE, "page": 1}
-        data = fetch_page(session, params)
+    # Sample each region to discover new wards
+    for region_code, region_name in REGIONS.items():
+        data = fetch_page(session, {
+            "region_v2": region_code, "cg": 1000,
+            "limit": PAGE_SIZE, "page": 1
+        })
         for ad in data.get("ads", []):
             wc = ad.get("ward")
             if wc and wc not in wards:
-                wards[wc] = (ad.get("area_v2"), ad.get("area_name"), ad.get("ward_name"))
+                wards[wc] = (
+                    ad.get("area_v2"), ad.get("area_name"),
+                    ad.get("ward_name"), region_code, region_name,
+                )
         time.sleep(DELAY)
 
-    log.info(f"Discovered {len(wards)} unique wards across HCMC")
+    # Extra HCMC district sampling for finer ward coverage
+    for dist_code in HCMC_DISTRICTS:
+        data = fetch_page(session, {
+            "area_v2": dist_code, "cg": 1000,
+            "limit": PAGE_SIZE, "page": 1
+        })
+        for ad in data.get("ads", []):
+            wc = ad.get("ward")
+            if wc and wc not in wards:
+                wards[wc] = (
+                    ad.get("area_v2"), ad.get("area_name"),
+                    ad.get("ward_name"), 13000, "TP Hồ Chí Minh",
+                )
+        time.sleep(DELAY)
+
+    log.info(f"Discovered {len(wards)} unique wards across Vietnam")
     return wards
 
 
@@ -187,19 +238,18 @@ def scrape(categories=None):
     init_db(conn)
     session = requests.Session()
 
-    # Step 1: discover all ward codes
-    log.info("Discovering ward codes...")
+    log.info("Step 1 — Discovering wards nationwide...")
     wards = discover_wards(session, conn)
 
     total_saved = 0
 
-    # Step 2: for each category × ward, fetch all listings
     for cat_code, cat_label in categories.items():
         log.info(f"\n{'='*60}")
-        log.info(f"Category: {cat_code} ({cat_label}) — {len(wards)} wards to query")
+        log.info(f"Category: {cat_code} ({cat_label}) — {len(wards)} wards")
         cat_saved = 0
 
-        for i, (ward_code, (dist_code, dist_name, ward_name)) in enumerate(wards.items(), 1):
+        for i, (ward_code, (dist_code, dist_name, ward_name,
+                            region_code, region_name)) in enumerate(wards.items(), 1):
             data = fetch_page(session, {
                 "ward": ward_code, "cg": cat_code,
                 "limit": PAGE_SIZE, "page": 1
@@ -211,49 +261,45 @@ def scrape(categories=None):
                 time.sleep(DELAY)
                 continue
 
-            # Ward has > 50 listings — slice by price range
             if total > PAGE_SIZE:
-                log.info(f"  ward {ward_name} ({dist_name}): {total} listings — price slicing")
-                ads = _fetch_by_price_slices(session, ward_code, cat_code, total)
+                log.info(f"  ward {ward_name} ({dist_name}): {total} — price slicing")
+                ads = _fetch_by_price_slices(session, ward_code, cat_code)
 
-            saved = upsert_ads(conn, ads, cat_code, cat_label)
+            saved = upsert_ads(conn, ads, cat_code, cat_label, region_code, region_name)
             cat_saved += saved
 
-            if i % 50 == 0 or total > 0:
-                log.info(f"  [{i}/{len(wards)}] {ward_name:<35} {dist_name:<25} → {len(ads)} ads")
+            if i % 100 == 0:
+                log.info(f"  [{i}/{len(wards)}] {region_name} | {dist_name} | {ward_name} → {len(ads)} ads")
+            elif total > 0:
+                log.info(f"  [{i}/{len(wards)}] {ward_name:<30} {dist_name:<25} → {len(ads)} ads")
 
             time.sleep(DELAY)
 
         total_saved += cat_saved
-        log.info(f"  Category {cat_label} done: {cat_saved} upserted")
+        log.info(f"Category {cat_label} done: {cat_saved} upserted")
 
     conn.close()
-    log.info(f"\nDone. Total upserted: {total_saved} → {DB_PATH}")
+    log.info(f"\nDone. Total: {total_saved} → {DB_PATH}")
     return total_saved
 
 
-def _fetch_by_price_slices(session: requests.Session, ward_code: int, cat_code: int, total: int) -> list[dict]:
-    """Fetch all listings for a ward by slicing on price when > 50 results."""
-    # VND price buckets covering 0 → 200 billion
-    breakpoints = [0, 1e9, 2e9, 3e9, 5e9, 8e9, 12e9, 20e9, 50e9, 200e9]
+def _fetch_by_price_slices(session: requests.Session, ward_code: int,
+                            cat_code: int) -> list[dict]:
+    breakpoints = [0, 5e8, 1e9, 2e9, 3e9, 5e9, 8e9, 12e9, 20e9, 50e9, 500e9]
     all_ads: list[dict] = []
     seen: set[int] = set()
-
     for i in range(len(breakpoints) - 1):
-        params = {
-            "ward": ward_code, "cg": cat_code,
-            "limit": PAGE_SIZE, "page": 1,
+        data = fetch_page(session, {
+            "ward": ward_code, "cg": cat_code, "limit": PAGE_SIZE, "page": 1,
             "price_min": int(breakpoints[i]),
             "price_max": int(breakpoints[i + 1]),
-        }
-        data = fetch_page(session, params)
+        })
         for ad in data.get("ads", []):
             aid = ad.get("ad_id")
             if aid and aid not in seen:
                 seen.add(aid)
                 all_ads.append(ad)
         time.sleep(DELAY)
-
     return all_ads
 
 
